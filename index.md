@@ -1,10 +1,23 @@
 <style>
-  .cuadro { float: right; margin-left: 1em; }
+  .side-img {
+    float: right;
+    margin: 0 0 2em 1em;
+    max-width: max(min(100%, 300px), 50%) !important;
+  }
+  
+  @media (max-width: 650px) {
+    .side-img {
+      float: none;
+      display: block;
+      margin: 0 auto 2em;
+      max-width: 100% !important;
+    }
+  }
 </style>
 
 # Filosódromo
 
-<img class="cuadro" width="500" alt="Pintura de Alfred Sisley, 1876" src="./DP130325_web.jpg" />
+<img class="side-img" width="500" alt="Pintura de Alfred Sisley, 1876" src="./DP130325_web.jpg" />
 
 Desde la antigüedad, la gente disfrutaba filosofar caminando. Ahora lo hacemos en el Parque Chacabuco, los sábados por la tarde.
 
