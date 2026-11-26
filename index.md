@@ -4,4 +4,4 @@ Desde la antigüedad, la gente disfrutaba filosofar caminando. Ahora lo hacemos 
 
 Sumate a compartir una tarde primaveral conversando de filosofía. 
 
-Agendate el próximo evento [acá](https://calendar.app.google/6LPgMPsRAJqR9M4R7).
+Agendate el próximo evento [acá](https://forms.gle/ASzN8fSBNwwfxsW59)).
