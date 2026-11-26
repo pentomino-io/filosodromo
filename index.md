@@ -10,7 +10,7 @@
       float: none;
       display: block;
       margin: 0 auto 2em;
-      max-width: 100% !important;
+      max-width: min(100%, 350px) !important;
     }
   }
 </style>
